@@ -1,0 +1,1850 @@
+[
+    {
+        "id": 1,
+        "title": "Essence Mascara Lash Princess",
+        "price": 9.99,
+        "rating": 2.56,
+        "category": "beauty",
+        "discountPercentage": 10.48,
+        "stock": 99,
+        "brand": "Essence"
+    },
+    {
+        "id": 2,
+        "title": "Eyeshadow Palette with Mirror",
+        "price": 19.99,
+        "rating": 2.86,
+        "category": "beauty",
+        "discountPercentage": 18.19,
+        "stock": 34,
+        "brand": "Glamour Beauty"
+    },
+    {
+        "id": 3,
+        "title": "Powder Canister",
+        "price": 14.99,
+        "rating": 4.64,
+        "category": "beauty",
+        "discountPercentage": 9.84,
+        "stock": 89,
+        "brand": "Velvet Touch"
+    },
+    {
+        "id": 4,
+        "title": "Red Lipstick",
+        "price": 12.99,
+        "rating": 4.36,
+        "category": "beauty",
+        "discountPercentage": 12.16,
+        "stock": 91,
+        "brand": "Chic Cosmetics"
+    },
+    {
+        "id": 5,
+        "title": "Red Nail Polish",
+        "price": 8.99,
+        "rating": 4.32,
+        "category": "beauty",
+        "discountPercentage": 11.44,
+        "stock": 79,
+        "brand": "Nail Couture"
+    },
+    {
+        "id": 6,
+        "title": "Calvin Klein CK One",
+        "price": 49.99,
+        "rating": 4.37,
+        "category": "fragrances",
+        "discountPercentage": 1.89,
+        "stock": 29,
+        "brand": "Calvin Klein"
+    },
+    {
+        "id": 7,
+        "title": "Chanel Coco Noir Eau De",
+        "price": 129.99,
+        "rating": 4.26,
+        "category": "fragrances",
+        "discountPercentage": 16.51,
+        "stock": 58,
+        "brand": "Chanel"
+    },
+    {
+        "id": 8,
+        "title": "Dior J'adore",
+        "price": 89.99,
+        "rating": 3.8,
+        "category": "fragrances",
+        "discountPercentage": 14.72,
+        "stock": 98,
+        "brand": "Dior"
+    },
+    {
+        "id": 9,
+        "title": "Dolce Shine Eau de",
+        "price": 69.99,
+        "rating": 3.96,
+        "category": "fragrances",
+        "discountPercentage": 0.62,
+        "stock": 4,
+        "brand": "Dolce & Gabbana"
+    },
+    {
+        "id": 10,
+        "title": "Gucci Bloom Eau de",
+        "price": 79.99,
+        "rating": 2.74,
+        "category": "fragrances",
+        "discountPercentage": 14.39,
+        "stock": 91,
+        "brand": "Gucci"
+    },
+    {
+        "id": 11,
+        "title": "Annibale Colombo Bed",
+        "price": 1899.99,
+        "rating": 4.77,
+        "category": "furniture",
+        "discountPercentage": 8.57,
+        "stock": 88,
+        "brand": "Annibale Colombo"
+    },
+    {
+        "id": 12,
+        "title": "Annibale Colombo Sofa",
+        "price": 2499.99,
+        "rating": 3.92,
+        "category": "furniture",
+        "discountPercentage": 14.4,
+        "stock": 60,
+        "brand": "Annibale Colombo"
+    },
+    {
+        "id": 13,
+        "title": "Bedside Table African Cherry",
+        "price": 299.99,
+        "rating": 2.87,
+        "category": "furniture",
+        "discountPercentage": 19.09,
+        "stock": 64,
+        "brand": "Furniture Co."
+    },
+    {
+        "id": 14,
+        "title": "Knoll Saarinen Executive Conference Chair",
+        "price": 499.99,
+        "rating": 4.88,
+        "category": "furniture",
+        "discountPercentage": 2.01,
+        "stock": 26,
+        "brand": "Knoll"
+    },
+    {
+        "id": 15,
+        "title": "Wooden Bathroom Sink With Mirror",
+        "price": 799.99,
+        "rating": 3.59,
+        "category": "furniture",
+        "discountPercentage": 8.8,
+        "stock": 7,
+        "brand": "Bath Trends"
+    },
+    {
+        "id": 16,
+        "title": "Apple",
+        "price": 1.99,
+        "rating": 4.19,
+        "category": "groceries",
+        "discountPercentage": 12.62,
+        "stock": 8
+    },
+    {
+        "id": 17,
+        "title": "Beef Steak",
+        "price": 12.99,
+        "rating": 4.47,
+        "category": "groceries",
+        "discountPercentage": 9.61,
+        "stock": 86
+    },
+    {
+        "id": 18,
+        "title": "Cat Food",
+        "price": 8.99,
+        "rating": 3.13,
+        "category": "groceries",
+        "discountPercentage": 9.58,
+        "stock": 46
+    },
+    {
+        "id": 19,
+        "title": "Chicken Meat",
+        "price": 9.99,
+        "rating": 3.19,
+        "category": "groceries",
+        "discountPercentage": 13.7,
+        "stock": 97
+    },
+    {
+        "id": 20,
+        "title": "Cooking Oil",
+        "price": 4.99,
+        "rating": 4.8,
+        "category": "groceries",
+        "discountPercentage": 9.33,
+        "stock": 10
+    },
+    {
+        "id": 21,
+        "title": "Cucumber",
+        "price": 1.49,
+        "rating": 4.07,
+        "category": "groceries",
+        "discountPercentage": 0.16,
+        "stock": 84
+    },
+    {
+        "id": 22,
+        "title": "Dog Food",
+        "price": 10.99,
+        "rating": 4.55,
+        "category": "groceries",
+        "discountPercentage": 10.27,
+        "stock": 71
+    },
+    {
+        "id": 23,
+        "title": "Eggs",
+        "price": 2.99,
+        "rating": 2.53,
+        "category": "groceries",
+        "discountPercentage": 11.05,
+        "stock": 9
+    },
+    {
+        "id": 24,
+        "title": "Fish Steak",
+        "price": 14.99,
+        "rating": 3.78,
+        "category": "groceries",
+        "discountPercentage": 4.23,
+        "stock": 74
+    },
+    {
+        "id": 25,
+        "title": "Green Bell Pepper",
+        "price": 1.29,
+        "rating": 3.25,
+        "category": "groceries",
+        "discountPercentage": 0.16,
+        "stock": 33
+    },
+    {
+        "id": 26,
+        "title": "Green Chili Pepper",
+        "price": 0.99,
+        "rating": 3.66,
+        "category": "groceries",
+        "discountPercentage": 1,
+        "stock": 3
+    },
+    {
+        "id": 27,
+        "title": "Honey Jar",
+        "price": 6.99,
+        "rating": 3.97,
+        "category": "groceries",
+        "discountPercentage": 14.4,
+        "stock": 34
+    },
+    {
+        "id": 28,
+        "title": "Ice Cream",
+        "price": 5.49,
+        "rating": 3.39,
+        "category": "groceries",
+        "discountPercentage": 8.69,
+        "stock": 27
+    },
+    {
+        "id": 29,
+        "title": "Juice",
+        "price": 3.99,
+        "rating": 3.94,
+        "category": "groceries",
+        "discountPercentage": 12.06,
+        "stock": 50
+    },
+    {
+        "id": 30,
+        "title": "Kiwi",
+        "price": 2.49,
+        "rating": 4.93,
+        "category": "groceries",
+        "discountPercentage": 15.22,
+        "stock": 99
+    },
+    {
+        "id": 31,
+        "title": "Lemon",
+        "price": 0.79,
+        "rating": 3.53,
+        "category": "groceries",
+        "discountPercentage": 9.7,
+        "stock": 31
+    },
+    {
+        "id": 32,
+        "title": "Milk",
+        "price": 3.49,
+        "rating": 2.61,
+        "category": "groceries",
+        "discountPercentage": 13.74,
+        "stock": 27
+    },
+    {
+        "id": 33,
+        "title": "Mulberry",
+        "price": 4.99,
+        "rating": 4.95,
+        "category": "groceries",
+        "discountPercentage": 12.87,
+        "stock": 99
+    },
+    {
+        "id": 34,
+        "title": "Nescafe Coffee",
+        "price": 7.99,
+        "rating": 4.82,
+        "category": "groceries",
+        "discountPercentage": 1.59,
+        "stock": 57
+    },
+    {
+        "id": 35,
+        "title": "Potatoes",
+        "price": 2.29,
+        "rating": 4.81,
+        "category": "groceries",
+        "discountPercentage": 5.38,
+        "stock": 13
+    },
+    {
+        "id": 36,
+        "title": "Protein Powder",
+        "price": 19.99,
+        "rating": 4.18,
+        "category": "groceries",
+        "discountPercentage": 7.59,
+        "stock": 80
+    },
+    {
+        "id": 37,
+        "title": "Red Onions",
+        "price": 1.99,
+        "rating": 4.2,
+        "category": "groceries",
+        "discountPercentage": 9.9,
+        "stock": 82
+    },
+    {
+        "id": 38,
+        "title": "Rice",
+        "price": 5.99,
+        "rating": 3.18,
+        "category": "groceries",
+        "discountPercentage": 9.29,
+        "stock": 59
+    },
+    {
+        "id": 39,
+        "title": "Soft Drinks",
+        "price": 1.99,
+        "rating": 4.75,
+        "category": "groceries",
+        "discountPercentage": 17.48,
+        "stock": 53
+    },
+    {
+        "id": 40,
+        "title": "Strawberry",
+        "price": 3.99,
+        "rating": 3.08,
+        "category": "groceries",
+        "discountPercentage": 1.12,
+        "stock": 46
+    },
+    {
+        "id": 41,
+        "title": "Tissue Paper Box",
+        "price": 2.49,
+        "rating": 2.69,
+        "category": "groceries",
+        "discountPercentage": 13.28,
+        "stock": 86
+    },
+    {
+        "id": 42,
+        "title": "Water",
+        "price": 0.99,
+        "rating": 4.96,
+        "category": "groceries",
+        "discountPercentage": 14.92,
+        "stock": 53
+    },
+    {
+        "id": 43,
+        "title": "Decoration Swing",
+        "price": 59.99,
+        "rating": 3.16,
+        "category": "home-decoration",
+        "discountPercentage": 10.41,
+        "stock": 47
+    },
+    {
+        "id": 44,
+        "title": "Family Tree Photo Frame",
+        "price": 29.99,
+        "rating": 4.53,
+        "category": "home-decoration",
+        "discountPercentage": 14.87,
+        "stock": 77
+    },
+    {
+        "id": 45,
+        "title": "House Showpiece Plant",
+        "price": 39.99,
+        "rating": 4.67,
+        "category": "home-decoration",
+        "discountPercentage": 7.46,
+        "stock": 28
+    },
+    {
+        "id": 46,
+        "title": "Plant Pot",
+        "price": 14.99,
+        "rating": 3.01,
+        "category": "home-decoration",
+        "discountPercentage": 6.84,
+        "stock": 59
+    },
+    {
+        "id": 47,
+        "title": "Table Lamp",
+        "price": 49.99,
+        "rating": 3.55,
+        "category": "home-decoration",
+        "discountPercentage": 7.09,
+        "stock": 9
+    },
+    {
+        "id": 48,
+        "title": "Bamboo Spatula",
+        "price": 7.99,
+        "rating": 3.27,
+        "category": "kitchen-accessories",
+        "discountPercentage": 2.84,
+        "stock": 37
+    },
+    {
+        "id": 49,
+        "title": "Black Aluminium Cup",
+        "price": 5.99,
+        "rating": 4.46,
+        "category": "kitchen-accessories",
+        "discountPercentage": 15.65,
+        "stock": 75
+    },
+    {
+        "id": 50,
+        "title": "Black Whisk",
+        "price": 9.99,
+        "rating": 3.9,
+        "category": "kitchen-accessories",
+        "discountPercentage": 10.24,
+        "stock": 73
+    },
+    {
+        "id": 51,
+        "title": "Boxed Blender",
+        "price": 39.99,
+        "rating": 4.56,
+        "category": "kitchen-accessories",
+        "discountPercentage": 7.26,
+        "stock": 9
+    },
+    {
+        "id": 52,
+        "title": "Carbon Steel Wok",
+        "price": 29.99,
+        "rating": 4.05,
+        "category": "kitchen-accessories",
+        "discountPercentage": 6.53,
+        "stock": 40
+    },
+    {
+        "id": 53,
+        "title": "Chopping Board",
+        "price": 12.99,
+        "rating": 3.7,
+        "category": "kitchen-accessories",
+        "discountPercentage": 8.03,
+        "stock": 14
+    },
+    {
+        "id": 54,
+        "title": "Citrus Squeezer Yellow",
+        "price": 8.99,
+        "rating": 4.63,
+        "category": "kitchen-accessories",
+        "discountPercentage": 12.1,
+        "stock": 22
+    },
+    {
+        "id": 55,
+        "title": "Egg Slicer",
+        "price": 6.99,
+        "rating": 3.09,
+        "category": "kitchen-accessories",
+        "discountPercentage": 14.76,
+        "stock": 40
+    },
+    {
+        "id": 56,
+        "title": "Electric Stove",
+        "price": 49.99,
+        "rating": 4.11,
+        "category": "kitchen-accessories",
+        "discountPercentage": 14.04,
+        "stock": 21
+    },
+    {
+        "id": 57,
+        "title": "Fine Mesh Strainer",
+        "price": 9.99,
+        "rating": 3.04,
+        "category": "kitchen-accessories",
+        "discountPercentage": 3.5,
+        "stock": 85
+    },
+    {
+        "id": 58,
+        "title": "Fork",
+        "price": 3.99,
+        "rating": 3.11,
+        "category": "kitchen-accessories",
+        "discountPercentage": 8.07,
+        "stock": 7
+    },
+    {
+        "id": 59,
+        "title": "Glass",
+        "price": 4.99,
+        "rating": 4.02,
+        "category": "kitchen-accessories",
+        "discountPercentage": 7.92,
+        "stock": 46
+    },
+    {
+        "id": 60,
+        "title": "Grater Black",
+        "price": 10.99,
+        "rating": 3.21,
+        "category": "kitchen-accessories",
+        "discountPercentage": 3.56,
+        "stock": 84
+    },
+    {
+        "id": 61,
+        "title": "Hand Blender",
+        "price": 34.99,
+        "rating": 3.86,
+        "category": "kitchen-accessories",
+        "discountPercentage": 17.02,
+        "stock": 84
+    },
+    {
+        "id": 62,
+        "title": "Ice Cube Tray",
+        "price": 5.99,
+        "rating": 4.71,
+        "category": "kitchen-accessories",
+        "discountPercentage": 0.63,
+        "stock": 13
+    },
+    {
+        "id": 63,
+        "title": "Kitchen Sieve",
+        "price": 7.99,
+        "rating": 3.09,
+        "category": "kitchen-accessories",
+        "discountPercentage": 18.91,
+        "stock": 68
+    },
+    {
+        "id": 64,
+        "title": "Knife",
+        "price": 14.99,
+        "rating": 3.26,
+        "category": "kitchen-accessories",
+        "discountPercentage": 18.86,
+        "stock": 7
+    },
+    {
+        "id": 65,
+        "title": "Lunch Box",
+        "price": 12.99,
+        "rating": 4.93,
+        "category": "kitchen-accessories",
+        "discountPercentage": 10.34,
+        "stock": 94
+    },
+    {
+        "id": 66,
+        "title": "Microwave Oven",
+        "price": 89.99,
+        "rating": 4.82,
+        "category": "kitchen-accessories",
+        "discountPercentage": 12.13,
+        "stock": 59
+    },
+    {
+        "id": 67,
+        "title": "Mug Tree Stand",
+        "price": 15.99,
+        "rating": 2.64,
+        "category": "kitchen-accessories",
+        "discountPercentage": 9.25,
+        "stock": 88
+    },
+    {
+        "id": 68,
+        "title": "Pan",
+        "price": 24.99,
+        "rating": 2.79,
+        "category": "kitchen-accessories",
+        "discountPercentage": 3,
+        "stock": 90
+    },
+    {
+        "id": 69,
+        "title": "Plate",
+        "price": 3.99,
+        "rating": 3.65,
+        "category": "kitchen-accessories",
+        "discountPercentage": 7.31,
+        "stock": 66
+    },
+    {
+        "id": 70,
+        "title": "Red Tongs",
+        "price": 6.99,
+        "rating": 4.42,
+        "category": "kitchen-accessories",
+        "discountPercentage": 14.52,
+        "stock": 82
+    },
+    {
+        "id": 71,
+        "title": "Silver Pot With Glass Cap",
+        "price": 39.99,
+        "rating": 3.22,
+        "category": "kitchen-accessories",
+        "discountPercentage": 5.7,
+        "stock": 40
+    },
+    {
+        "id": 72,
+        "title": "Slotted Turner",
+        "price": 8.99,
+        "rating": 3.4,
+        "category": "kitchen-accessories",
+        "discountPercentage": 13.35,
+        "stock": 88
+    },
+    {
+        "id": 73,
+        "title": "Spice Rack",
+        "price": 19.99,
+        "rating": 4.87,
+        "category": "kitchen-accessories",
+        "discountPercentage": 12.09,
+        "stock": 79
+    },
+    {
+        "id": 74,
+        "title": "Spoon",
+        "price": 4.99,
+        "rating": 4.03,
+        "category": "kitchen-accessories",
+        "discountPercentage": 1.53,
+        "stock": 59
+    },
+    {
+        "id": 75,
+        "title": "Tray",
+        "price": 16.99,
+        "rating": 4.62,
+        "category": "kitchen-accessories",
+        "discountPercentage": 7.48,
+        "stock": 71
+    },
+    {
+        "id": 76,
+        "title": "Wooden Rolling Pin",
+        "price": 11.99,
+        "rating": 2.92,
+        "category": "kitchen-accessories",
+        "discountPercentage": 9.75,
+        "stock": 80
+    },
+    {
+        "id": 77,
+        "title": "Yellow Peeler",
+        "price": 5.99,
+        "rating": 4.24,
+        "category": "kitchen-accessories",
+        "discountPercentage": 12.48,
+        "stock": 35
+    },
+    {
+        "id": 78,
+        "title": "Apple MacBook Pro 14 Inch Space Grey",
+        "price": 1999.99,
+        "rating": 3.65,
+        "category": "laptops",
+        "discountPercentage": 4.69,
+        "stock": 24,
+        "brand": "Apple"
+    },
+    {
+        "id": 79,
+        "title": "Asus Zenbook Pro Dual Screen Laptop",
+        "price": 1799.99,
+        "rating": 3.95,
+        "category": "laptops",
+        "discountPercentage": 11.14,
+        "stock": 45,
+        "brand": "Asus"
+    },
+    {
+        "id": 80,
+        "title": "Huawei Matebook X Pro",
+        "price": 1399.99,
+        "rating": 4.98,
+        "category": "laptops",
+        "discountPercentage": 9.38,
+        "stock": 75,
+        "brand": "Huawei"
+    },
+    {
+        "id": 81,
+        "title": "Lenovo Yoga 920",
+        "price": 1099.99,
+        "rating": 2.86,
+        "category": "laptops",
+        "discountPercentage": 6.55,
+        "stock": 40,
+        "brand": "Lenovo"
+    },
+    {
+        "id": 82,
+        "title": "New DELL XPS 13 9300 Laptop",
+        "price": 1499.99,
+        "rating": 2.67,
+        "category": "laptops",
+        "discountPercentage": 11.89,
+        "stock": 74,
+        "brand": "Dell"
+    },
+    {
+        "id": 83,
+        "title": "Blue & Black Check Shirt",
+        "price": 29.99,
+        "rating": 3.64,
+        "category": "mens-shirts",
+        "discountPercentage": 15.35,
+        "stock": 38,
+        "brand": "Fashion Trends"
+    },
+    {
+        "id": 84,
+        "title": "Gigabyte Aorus Men Tshirt",
+        "price": 24.99,
+        "rating": 3.18,
+        "category": "mens-shirts",
+        "discountPercentage": 0.94,
+        "stock": 90,
+        "brand": "Gigabyte"
+    },
+    {
+        "id": 85,
+        "title": "Man Plaid Shirt",
+        "price": 34.99,
+        "rating": 3.46,
+        "category": "mens-shirts",
+        "discountPercentage": 19.5,
+        "stock": 82,
+        "brand": "Classic Wear"
+    },
+    {
+        "id": 86,
+        "title": "Man Short Sleeve Shirt",
+        "price": 19.99,
+        "rating": 2.9,
+        "category": "mens-shirts",
+        "discountPercentage": 6.83,
+        "stock": 2,
+        "brand": "Casual Comfort"
+    },
+    {
+        "id": 87,
+        "title": "Men Check Shirt",
+        "price": 27.99,
+        "rating": 2.72,
+        "category": "mens-shirts",
+        "discountPercentage": 11.38,
+        "stock": 95,
+        "brand": "Urban Chic"
+    },
+    {
+        "id": 88,
+        "title": "Nike Air Jordan 1 Red And Black",
+        "price": 149.99,
+        "rating": 4.77,
+        "category": "mens-shoes",
+        "discountPercentage": 4.12,
+        "stock": 7,
+        "brand": "Nike"
+    },
+    {
+        "id": 89,
+        "title": "Nike Baseball Cleats",
+        "price": 79.99,
+        "rating": 3.88,
+        "category": "mens-shoes",
+        "discountPercentage": 18.04,
+        "stock": 12,
+        "brand": "Nike"
+    },
+    {
+        "id": 90,
+        "title": "Puma Future Rider Trainers",
+        "price": 89.99,
+        "rating": 4.9,
+        "category": "mens-shoes",
+        "discountPercentage": 4.2,
+        "stock": 90,
+        "brand": "Puma"
+    },
+    {
+        "id": 91,
+        "title": "Sports Sneakers Off White & Red",
+        "price": 119.99,
+        "rating": 4.77,
+        "category": "mens-shoes",
+        "discountPercentage": 4.97,
+        "stock": 17,
+        "brand": "Off White"
+    },
+    {
+        "id": 92,
+        "title": "Sports Sneakers Off White Red",
+        "price": 109.99,
+        "rating": 4.69,
+        "category": "mens-shoes",
+        "discountPercentage": 0.04,
+        "stock": 62,
+        "brand": "Off White"
+    },
+    {
+        "id": 93,
+        "title": "Brown Leather Belt Watch",
+        "price": 89.99,
+        "rating": 4.19,
+        "category": "mens-watches",
+        "discountPercentage": 5.99,
+        "stock": 32,
+        "brand": "Fashion Timepieces"
+    },
+    {
+        "id": 94,
+        "title": "Longines Master Collection",
+        "price": 1499.99,
+        "rating": 3.87,
+        "category": "mens-watches",
+        "discountPercentage": 17.24,
+        "stock": 100,
+        "brand": "Longines"
+    },
+    {
+        "id": 95,
+        "title": "Rolex Cellini Date Black Dial",
+        "price": 8999.99,
+        "rating": 4.97,
+        "category": "mens-watches",
+        "discountPercentage": 8.88,
+        "stock": 40,
+        "brand": "Rolex"
+    },
+    {
+        "id": 96,
+        "title": "Rolex Cellini Moonphase",
+        "price": 12999.99,
+        "rating": 2.58,
+        "category": "mens-watches",
+        "discountPercentage": 17.52,
+        "stock": 36,
+        "brand": "Rolex"
+    },
+    {
+        "id": 97,
+        "title": "Rolex Datejust",
+        "price": 10999.99,
+        "rating": 3.66,
+        "category": "mens-watches",
+        "discountPercentage": 3.73,
+        "stock": 86,
+        "brand": "Rolex"
+    },
+    {
+        "id": 98,
+        "title": "Rolex Submariner Watch",
+        "price": 13999.99,
+        "rating": 2.69,
+        "category": "mens-watches",
+        "discountPercentage": 5.05,
+        "stock": 55,
+        "brand": "Rolex"
+    },
+    {
+        "id": 99,
+        "title": "Amazon Echo Plus",
+        "price": 99.99,
+        "rating": 4.99,
+        "category": "mobile-accessories",
+        "discountPercentage": 12.07,
+        "stock": 61,
+        "brand": "Amazon"
+    },
+    {
+        "id": 100,
+        "title": "Apple Airpods",
+        "price": 129.99,
+        "rating": 4.15,
+        "category": "mobile-accessories",
+        "discountPercentage": 15.54,
+        "stock": 67,
+        "brand": "Apple"
+    },
+    {
+        "id": 101,
+        "title": "Apple AirPods Max Silver",
+        "price": 549.99,
+        "rating": 3.47,
+        "category": "mobile-accessories",
+        "discountPercentage": 13.67,
+        "stock": 59,
+        "brand": "Apple"
+    },
+    {
+        "id": 102,
+        "title": "Apple Airpower Wireless Charger",
+        "price": 79.99,
+        "rating": 3.68,
+        "category": "mobile-accessories",
+        "discountPercentage": 4.48,
+        "stock": 1,
+        "brand": "Apple"
+    },
+    {
+        "id": 103,
+        "title": "Apple HomePod Mini Cosmic Grey",
+        "price": 99.99,
+        "rating": 4.62,
+        "category": "mobile-accessories",
+        "discountPercentage": 18.1,
+        "stock": 27,
+        "brand": "Apple"
+    },
+    {
+        "id": 104,
+        "title": "Apple iPhone Charger",
+        "price": 19.99,
+        "rating": 4.15,
+        "category": "mobile-accessories",
+        "discountPercentage": 18.52,
+        "stock": 31,
+        "brand": "Apple"
+    },
+    {
+        "id": 105,
+        "title": "Apple MagSafe Battery Pack",
+        "price": 99.99,
+        "rating": 3.62,
+        "category": "mobile-accessories",
+        "discountPercentage": 17.17,
+        "stock": 1,
+        "brand": "Apple"
+    },
+    {
+        "id": 106,
+        "title": "Apple Watch Series 4 Gold",
+        "price": 349.99,
+        "rating": 2.74,
+        "category": "mobile-accessories",
+        "discountPercentage": 12.02,
+        "stock": 33,
+        "brand": "Apple"
+    },
+    {
+        "id": 107,
+        "title": "Beats Flex Wireless Earphones",
+        "price": 49.99,
+        "rating": 4.24,
+        "category": "mobile-accessories",
+        "discountPercentage": 5.73,
+        "stock": 50,
+        "brand": "Beats"
+    },
+    {
+        "id": 108,
+        "title": "iPhone 12 Silicone Case with MagSafe Plum",
+        "price": 29.99,
+        "rating": 3.62,
+        "category": "mobile-accessories",
+        "discountPercentage": 13.85,
+        "stock": 69,
+        "brand": "Apple"
+    },
+    {
+        "id": 109,
+        "title": "Monopod",
+        "price": 19.99,
+        "rating": 4.43,
+        "category": "mobile-accessories",
+        "discountPercentage": 8.58,
+        "stock": 48,
+        "brand": "TechGear"
+    },
+    {
+        "id": 110,
+        "title": "Selfie Lamp with iPhone",
+        "price": 14.99,
+        "rating": 3.55,
+        "category": "mobile-accessories",
+        "discountPercentage": 19.4,
+        "stock": 58,
+        "brand": "GadgetMaster"
+    },
+    {
+        "id": 111,
+        "title": "Selfie Stick Monopod",
+        "price": 12.99,
+        "rating": 3.88,
+        "category": "mobile-accessories",
+        "discountPercentage": 19.12,
+        "stock": 11,
+        "brand": "SnapTech"
+    },
+    {
+        "id": 112,
+        "title": "TV Studio Camera Pedestal",
+        "price": 499.99,
+        "rating": 2.78,
+        "category": "mobile-accessories",
+        "discountPercentage": 8.31,
+        "stock": 15,
+        "brand": "ProVision"
+    },
+    {
+        "id": 113,
+        "title": "Generic Motorcycle",
+        "price": 3999.99,
+        "rating": 4.91,
+        "category": "motorcycle",
+        "discountPercentage": 12.1,
+        "stock": 34,
+        "brand": "Generic Motors"
+    },
+    {
+        "id": 114,
+        "title": "Kawasaki Z800",
+        "price": 8999.99,
+        "rating": 3.98,
+        "category": "motorcycle",
+        "discountPercentage": 9.77,
+        "stock": 52,
+        "brand": "Kawasaki"
+    },
+    {
+        "id": 115,
+        "title": "MotoGP CI.H1",
+        "price": 14999.99,
+        "rating": 2.97,
+        "category": "motorcycle",
+        "discountPercentage": 6.92,
+        "stock": 10,
+        "brand": "MotoGP"
+    },
+    {
+        "id": 116,
+        "title": "Scooter Motorcycle",
+        "price": 2999.99,
+        "rating": 2.53,
+        "category": "motorcycle",
+        "discountPercentage": 6.27,
+        "stock": 84,
+        "brand": "ScootMaster"
+    },
+    {
+        "id": 117,
+        "title": "Sportbike Motorcycle",
+        "price": 7499.99,
+        "rating": 3.94,
+        "category": "motorcycle",
+        "discountPercentage": 11.58,
+        "stock": 0,
+        "brand": "SpeedMaster"
+    },
+    {
+        "id": 118,
+        "title": "Attitude Super Leaves Hand Soap",
+        "price": 8.99,
+        "rating": 3.19,
+        "category": "skin-care",
+        "discountPercentage": 18.49,
+        "stock": 94,
+        "brand": "Attitude"
+    },
+    {
+        "id": 119,
+        "title": "Olay Ultra Moisture Shea Butter Body Wash",
+        "price": 12.99,
+        "rating": 4.51,
+        "category": "skin-care",
+        "discountPercentage": 16.39,
+        "stock": 34,
+        "brand": "Olay"
+    },
+    {
+        "id": 120,
+        "title": "Vaseline Men Body and Face Lotion",
+        "price": 9.99,
+        "rating": 3.16,
+        "category": "skin-care",
+        "discountPercentage": 13.39,
+        "stock": 95,
+        "brand": "Vaseline"
+    },
+    {
+        "id": 121,
+        "title": "iPhone 5s",
+        "price": 199.99,
+        "rating": 2.83,
+        "category": "smartphones",
+        "discountPercentage": 12.91,
+        "stock": 25,
+        "brand": "Apple"
+    },
+    {
+        "id": 122,
+        "title": "iPhone 6",
+        "price": 299.99,
+        "rating": 3.41,
+        "category": "smartphones",
+        "discountPercentage": 6.69,
+        "stock": 60,
+        "brand": "Apple"
+    },
+    {
+        "id": 123,
+        "title": "iPhone 13 Pro",
+        "price": 1099.99,
+        "rating": 4.12,
+        "category": "smartphones",
+        "discountPercentage": 9.37,
+        "stock": 56,
+        "brand": "Apple"
+    },
+    {
+        "id": 124,
+        "title": "iPhone X",
+        "price": 899.99,
+        "rating": 2.51,
+        "category": "smartphones",
+        "discountPercentage": 19.59,
+        "stock": 37,
+        "brand": "Apple"
+    },
+    {
+        "id": 125,
+        "title": "Oppo A57",
+        "price": 249.99,
+        "rating": 3.94,
+        "category": "smartphones",
+        "discountPercentage": 2.43,
+        "stock": 19,
+        "brand": "Oppo"
+    },
+    {
+        "id": 126,
+        "title": "Oppo F19 Pro Plus",
+        "price": 399.99,
+        "rating": 3.51,
+        "category": "smartphones",
+        "discountPercentage": 18.64,
+        "stock": 78,
+        "brand": "Oppo"
+    },
+    {
+        "id": 127,
+        "title": "Oppo K1",
+        "price": 299.99,
+        "rating": 4.25,
+        "category": "smartphones",
+        "discountPercentage": 18.29,
+        "stock": 55,
+        "brand": "Oppo"
+    },
+    {
+        "id": 128,
+        "title": "Realme C35",
+        "price": 149.99,
+        "rating": 4.2,
+        "category": "smartphones",
+        "discountPercentage": 15.3,
+        "stock": 48,
+        "brand": "Realme"
+    },
+    {
+        "id": 129,
+        "title": "Realme X",
+        "price": 299.99,
+        "rating": 3.7,
+        "category": "smartphones",
+        "discountPercentage": 6.95,
+        "stock": 12,
+        "brand": "Realme"
+    },
+    {
+        "id": 130,
+        "title": "Realme XT",
+        "price": 349.99,
+        "rating": 4.58,
+        "category": "smartphones",
+        "discountPercentage": 11.51,
+        "stock": 80,
+        "brand": "Realme"
+    },
+    {
+        "id": 131,
+        "title": "Samsung Galaxy S7",
+        "price": 299.99,
+        "rating": 3.3,
+        "category": "smartphones",
+        "discountPercentage": 19.55,
+        "stock": 67,
+        "brand": "Samsung"
+    },
+    {
+        "id": 132,
+        "title": "Samsung Galaxy S8",
+        "price": 499.99,
+        "rating": 4.4,
+        "category": "smartphones",
+        "discountPercentage": 19.45,
+        "stock": 0,
+        "brand": "Samsung"
+    },
+    {
+        "id": 133,
+        "title": "Samsung Galaxy S10",
+        "price": 699.99,
+        "rating": 3.06,
+        "category": "smartphones",
+        "discountPercentage": 5.59,
+        "stock": 19,
+        "brand": "Samsung"
+    },
+    {
+        "id": 134,
+        "title": "Vivo S1",
+        "price": 249.99,
+        "rating": 3.5,
+        "category": "smartphones",
+        "discountPercentage": 10.17,
+        "stock": 50,
+        "brand": "Vivo"
+    },
+    {
+        "id": 135,
+        "title": "Vivo V9",
+        "price": 299.99,
+        "rating": 3.6,
+        "category": "smartphones",
+        "discountPercentage": 17.67,
+        "stock": 82,
+        "brand": "Vivo"
+    },
+    {
+        "id": 136,
+        "title": "Vivo X21",
+        "price": 499.99,
+        "rating": 4.26,
+        "category": "smartphones",
+        "discountPercentage": 17.41,
+        "stock": 7,
+        "brand": "Vivo"
+    },
+    {
+        "id": 137,
+        "title": "American Football",
+        "price": 19.99,
+        "rating": 4.91,
+        "category": "sports-accessories",
+        "discountPercentage": 4.93,
+        "stock": 53
+    },
+    {
+        "id": 138,
+        "title": "Baseball Ball",
+        "price": 8.99,
+        "rating": 2.57,
+        "category": "sports-accessories",
+        "discountPercentage": 1.71,
+        "stock": 100
+    },
+    {
+        "id": 139,
+        "title": "Baseball Glove",
+        "price": 24.99,
+        "rating": 3.96,
+        "category": "sports-accessories",
+        "discountPercentage": 2.9,
+        "stock": 22
+    },
+    {
+        "id": 140,
+        "title": "Basketball",
+        "price": 14.99,
+        "rating": 4.66,
+        "category": "sports-accessories",
+        "discountPercentage": 7.44,
+        "stock": 75
+    },
+    {
+        "id": 141,
+        "title": "Basketball Rim",
+        "price": 39.99,
+        "rating": 4.6,
+        "category": "sports-accessories",
+        "discountPercentage": 7.74,
+        "stock": 43
+    },
+    {
+        "id": 142,
+        "title": "Cricket Ball",
+        "price": 12.99,
+        "rating": 3.53,
+        "category": "sports-accessories",
+        "discountPercentage": 8.63,
+        "stock": 30
+    },
+    {
+        "id": 143,
+        "title": "Cricket Bat",
+        "price": 29.99,
+        "rating": 3.17,
+        "category": "sports-accessories",
+        "discountPercentage": 3.29,
+        "stock": 98
+    },
+    {
+        "id": 144,
+        "title": "Cricket Helmet",
+        "price": 44.99,
+        "rating": 4.69,
+        "category": "sports-accessories",
+        "discountPercentage": 9.64,
+        "stock": 10
+    },
+    {
+        "id": 145,
+        "title": "Cricket Wicket",
+        "price": 29.99,
+        "rating": 4.73,
+        "category": "sports-accessories",
+        "discountPercentage": 16.93,
+        "stock": 25
+    },
+    {
+        "id": 146,
+        "title": "Feather Shuttlecock",
+        "price": 5.99,
+        "rating": 2.85,
+        "category": "sports-accessories",
+        "discountPercentage": 2.95,
+        "stock": 95
+    },
+    {
+        "id": 147,
+        "title": "Football",
+        "price": 17.99,
+        "rating": 3.28,
+        "category": "sports-accessories",
+        "discountPercentage": 5.15,
+        "stock": 96
+    },
+    {
+        "id": 148,
+        "title": "Golf Ball",
+        "price": 9.99,
+        "rating": 4.3,
+        "category": "sports-accessories",
+        "discountPercentage": 17.37,
+        "stock": 84
+    },
+    {
+        "id": 149,
+        "title": "Iron Golf",
+        "price": 49.99,
+        "rating": 4.41,
+        "category": "sports-accessories",
+        "discountPercentage": 6.53,
+        "stock": 90
+    },
+    {
+        "id": 150,
+        "title": "Metal Baseball Bat",
+        "price": 29.99,
+        "rating": 4.66,
+        "category": "sports-accessories",
+        "discountPercentage": 19.51,
+        "stock": 16
+    },
+    {
+        "id": 151,
+        "title": "Tennis Ball",
+        "price": 6.99,
+        "rating": 4.06,
+        "category": "sports-accessories",
+        "discountPercentage": 11.76,
+        "stock": 28
+    },
+    {
+        "id": 152,
+        "title": "Tennis Racket",
+        "price": 49.99,
+        "rating": 4.03,
+        "category": "sports-accessories",
+        "discountPercentage": 19.61,
+        "stock": 6
+    },
+    {
+        "id": 153,
+        "title": "Volleyball",
+        "price": 11.99,
+        "rating": 3.84,
+        "category": "sports-accessories",
+        "discountPercentage": 12.25,
+        "stock": 0
+    },
+    {
+        "id": 154,
+        "title": "Black Sun Glasses",
+        "price": 29.99,
+        "rating": 4.41,
+        "category": "sunglasses",
+        "discountPercentage": 4.94,
+        "stock": 60,
+        "brand": "Fashion Shades"
+    },
+    {
+        "id": 155,
+        "title": "Classic Sun Glasses",
+        "price": 24.99,
+        "rating": 3.86,
+        "category": "sunglasses",
+        "discountPercentage": 4.94,
+        "stock": 1,
+        "brand": "Fashion Shades"
+    },
+    {
+        "id": 156,
+        "title": "Green and Black Glasses",
+        "price": 34.99,
+        "rating": 4.55,
+        "category": "sunglasses",
+        "discountPercentage": 1.01,
+        "stock": 24,
+        "brand": "Fashion Shades"
+    },
+    {
+        "id": 157,
+        "title": "Party Glasses",
+        "price": 19.99,
+        "rating": 2.79,
+        "category": "sunglasses",
+        "discountPercentage": 11.22,
+        "stock": 86,
+        "brand": "Fashion Fun"
+    },
+    {
+        "id": 158,
+        "title": "Sunglasses",
+        "price": 22.99,
+        "rating": 3.02,
+        "category": "sunglasses",
+        "discountPercentage": 1.51,
+        "stock": 27,
+        "brand": "Fashion Shades"
+    },
+    {
+        "id": 159,
+        "title": "iPad Mini 2021 Starlight",
+        "price": 499.99,
+        "rating": 3.18,
+        "category": "tablets",
+        "discountPercentage": 3.64,
+        "stock": 47,
+        "brand": "Apple"
+    },
+    {
+        "id": 160,
+        "title": "Samsung Galaxy Tab S8 Plus Grey",
+        "price": 599.99,
+        "rating": 4.68,
+        "category": "tablets",
+        "discountPercentage": 13.31,
+        "stock": 62,
+        "brand": "Samsung"
+    },
+    {
+        "id": 161,
+        "title": "Samsung Galaxy Tab White",
+        "price": 349.99,
+        "rating": 3.72,
+        "category": "tablets",
+        "discountPercentage": 18.2,
+        "stock": 92,
+        "brand": "Samsung"
+    },
+    {
+        "id": 162,
+        "title": "Blue Frock",
+        "price": 29.99,
+        "rating": 4.17,
+        "category": "tops",
+        "discountPercentage": 12.13,
+        "stock": 52
+    },
+    {
+        "id": 163,
+        "title": "Girl Summer Dress",
+        "price": 19.99,
+        "rating": 4.77,
+        "category": "tops",
+        "discountPercentage": 19.2,
+        "stock": 43
+    },
+    {
+        "id": 164,
+        "title": "Gray Dress",
+        "price": 34.99,
+        "rating": 2.72,
+        "category": "tops",
+        "discountPercentage": 14.28,
+        "stock": 55
+    },
+    {
+        "id": 165,
+        "title": "Short Frock",
+        "price": 24.99,
+        "rating": 3.23,
+        "category": "tops",
+        "discountPercentage": 13.45,
+        "stock": 22
+    },
+    {
+        "id": 166,
+        "title": "Tartan Dress",
+        "price": 39.99,
+        "rating": 4.05,
+        "category": "tops",
+        "discountPercentage": 12.95,
+        "stock": 73
+    },
+    {
+        "id": 167,
+        "title": "300 Touring",
+        "price": 28999.99,
+        "rating": 4.05,
+        "category": "vehicle",
+        "discountPercentage": 3.98,
+        "stock": 54,
+        "brand": "Chrysler"
+    },
+    {
+        "id": 168,
+        "title": "Charger SXT RWD",
+        "price": 32999.99,
+        "rating": 2.58,
+        "category": "vehicle",
+        "discountPercentage": 8.23,
+        "stock": 57,
+        "brand": "Dodge"
+    },
+    {
+        "id": 169,
+        "title": "Dodge Hornet GT Plus",
+        "price": 24999.99,
+        "rating": 2.65,
+        "category": "vehicle",
+        "discountPercentage": 2.63,
+        "stock": 82,
+        "brand": "Dodge"
+    },
+    {
+        "id": 170,
+        "title": "Durango SXT RWD",
+        "price": 36999.99,
+        "rating": 4.07,
+        "category": "vehicle",
+        "discountPercentage": 16.44,
+        "stock": 95,
+        "brand": "Dodge"
+    },
+    {
+        "id": 171,
+        "title": "Pacifica Touring",
+        "price": 31999.99,
+        "rating": 3.62,
+        "category": "vehicle",
+        "discountPercentage": 14.76,
+        "stock": 53,
+        "brand": "Chrysler"
+    },
+    {
+        "id": 172,
+        "title": "Blue Women's Handbag",
+        "price": 49.99,
+        "rating": 2.92,
+        "category": "womens-bags",
+        "discountPercentage": 17.88,
+        "stock": 76,
+        "brand": "Fashionista"
+    },
+    {
+        "id": 173,
+        "title": "Heshe Women's Leather Bag",
+        "price": 129.99,
+        "rating": 4.92,
+        "category": "womens-bags",
+        "discountPercentage": 3.87,
+        "stock": 99,
+        "brand": "Heshe"
+    },
+    {
+        "id": 174,
+        "title": "Prada Women Bag",
+        "price": 599.99,
+        "rating": 2.71,
+        "category": "womens-bags",
+        "discountPercentage": 14.09,
+        "stock": 75,
+        "brand": "Prada"
+    },
+    {
+        "id": 175,
+        "title": "White Faux Leather Backpack",
+        "price": 39.99,
+        "rating": 3.36,
+        "category": "womens-bags",
+        "discountPercentage": 15.2,
+        "stock": 39,
+        "brand": "Urban Chic"
+    },
+    {
+        "id": 176,
+        "title": "Women Handbag Black",
+        "price": 59.99,
+        "rating": 2.89,
+        "category": "womens-bags",
+        "discountPercentage": 11.63,
+        "stock": 11,
+        "brand": "Elegance Collection"
+    },
+    {
+        "id": 177,
+        "title": "Black Women's Gown",
+        "price": 129.99,
+        "rating": 3.64,
+        "category": "womens-dresses",
+        "discountPercentage": 10.48,
+        "stock": 25
+    },
+    {
+        "id": 178,
+        "title": "Corset Leather With Skirt",
+        "price": 89.99,
+        "rating": 3.05,
+        "category": "womens-dresses",
+        "discountPercentage": 16.26,
+        "stock": 30
+    },
+    {
+        "id": 179,
+        "title": "Corset With Black Skirt",
+        "price": 79.99,
+        "rating": 4.52,
+        "category": "womens-dresses",
+        "discountPercentage": 15.06,
+        "stock": 33
+    },
+    {
+        "id": 180,
+        "title": "Dress Pea",
+        "price": 49.99,
+        "rating": 4.88,
+        "category": "womens-dresses",
+        "discountPercentage": 17.68,
+        "stock": 6
+    },
+    {
+        "id": 181,
+        "title": "Marni Red & Black Suit",
+        "price": 179.99,
+        "rating": 4.48,
+        "category": "womens-dresses",
+        "discountPercentage": 19.02,
+        "stock": 62
+    },
+    {
+        "id": 182,
+        "title": "Green Crystal Earring",
+        "price": 29.99,
+        "rating": 3.96,
+        "category": "womens-jewellery",
+        "discountPercentage": 15.24,
+        "stock": 54
+    },
+    {
+        "id": 183,
+        "title": "Green Oval Earring",
+        "price": 24.99,
+        "rating": 3.57,
+        "category": "womens-jewellery",
+        "discountPercentage": 15.18,
+        "stock": 73
+    },
+    {
+        "id": 184,
+        "title": "Tropical Earring",
+        "price": 19.99,
+        "rating": 4.4,
+        "category": "womens-jewellery",
+        "discountPercentage": 0.76,
+        "stock": 1
+    },
+    {
+        "id": 185,
+        "title": "Black & Brown Slipper",
+        "price": 19.99,
+        "rating": 2.53,
+        "category": "womens-shoes",
+        "discountPercentage": 3.33,
+        "stock": 3,
+        "brand": "Comfort Trends"
+    },
+    {
+        "id": 186,
+        "title": "Calvin Klein Heel Shoes",
+        "price": 79.99,
+        "rating": 4.92,
+        "category": "womens-shoes",
+        "discountPercentage": 3.19,
+        "stock": 93,
+        "brand": "Calvin Klein"
+    },
+    {
+        "id": 187,
+        "title": "Golden Shoes Woman",
+        "price": 49.99,
+        "rating": 3.26,
+        "category": "womens-shoes",
+        "discountPercentage": 13.93,
+        "stock": 88,
+        "brand": "Fashion Diva"
+    },
+    {
+        "id": 188,
+        "title": "Pampi Shoes",
+        "price": 29.99,
+        "rating": 3.05,
+        "category": "womens-shoes",
+        "discountPercentage": 14.14,
+        "stock": 49,
+        "brand": "Pampi"
+    },
+    {
+        "id": 189,
+        "title": "Red Shoes",
+        "price": 34.99,
+        "rating": 3.25,
+        "category": "womens-shoes",
+        "discountPercentage": 17.69,
+        "stock": 7,
+        "brand": "Fashion Express"
+    },
+    {
+        "id": 190,
+        "title": "IWC Ingenieur Automatic Steel",
+        "price": 4999.99,
+        "rating": 2.93,
+        "category": "womens-watches",
+        "discountPercentage": 9.45,
+        "stock": 90,
+        "brand": "IWC"
+    },
+    {
+        "id": 191,
+        "title": "Rolex Cellini Moonphase",
+        "price": 15999.99,
+        "rating": 3.83,
+        "category": "womens-watches",
+        "discountPercentage": 4.11,
+        "stock": 52,
+        "brand": "Rolex"
+    },
+    {
+        "id": 192,
+        "title": "Rolex Datejust Women",
+        "price": 10999.99,
+        "rating": 2.86,
+        "category": "womens-watches",
+        "discountPercentage": 15.94,
+        "stock": 4,
+        "brand": "Rolex"
+    },
+    {
+        "id": 193,
+        "title": "Watch Gold for Women",
+        "price": 799.99,
+        "rating": 4.24,
+        "category": "womens-watches",
+        "discountPercentage": 18.34,
+        "stock": 0,
+        "brand": "Fashion Gold"
+    },
+    {
+        "id": 194,
+        "title": "Women's Wrist Watch",
+        "price": 129.99,
+        "rating": 3.52,
+        "category": "womens-watches",
+        "discountPercentage": 12.6,
+        "stock": 12,
+        "brand": "Fashion Co."
+    }
+]
